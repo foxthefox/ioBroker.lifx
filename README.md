@@ -170,4 +170,4 @@ Lifx adapter for ioBroker
 
 The MIT License (MIT)
 
-Copyright (c) 2016-2026 foxthefox <foxthefox@wysiwis.net>
+Copyright (c) 2016-2027 foxthefox <foxthefox@wysiwis.net>
